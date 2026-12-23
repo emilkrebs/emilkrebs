@@ -14,13 +14,11 @@ Language servers, Langium DSLs, VS Code extensions, and IDEs for clients at [Typ
 
 ### Projects
 
-| | |
-| :-- | :-- |
-| **[Prami](https://prami.app)** | Active recall and spaced repetition, in preview |
-| **[Healthstack](https://emilkrebs.dev/healthstack/)** | An IDE for lifestyle optimization with its own language, in preview |
-| **[VailNote](https://vailnote.com)** | Encrypted notes that destroy themselves |
-| **[Med Research MCP](https://emilkrebs.dev/med-research-mcp/)** | Evidence-graded literature search for AI agents |
-| **[WatchLock](https://github.com/emilkrebs/WatchLock)** | Lock your phone with your smartwatch |
+- **[Prami](https://prami.app)**: active recall and spaced repetition, in preview
+- **[Healthstack](https://emilkrebs.dev/healthstack/)**: an IDE for lifestyle optimization with its own language, in preview
+- **[VailNote](https://vailnote.com)**: encrypted notes that destroy themselves
+- **[Med Research MCP](https://emilkrebs.dev/med-research-mcp/)**: evidence-graded literature search for AI agents
+- **[WatchLock](https://github.com/emilkrebs/WatchLock)**: lock your phone with your smartwatch
 
 ### Contact
 
