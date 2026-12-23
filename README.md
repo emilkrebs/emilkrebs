@@ -4,7 +4,7 @@ I build the tools that read, understand, and transform code, and ship products o
 
 ### Open source
 
-**[Elected Eclipse Langium Committer](https://projects.eclipse.org/projects/ecd.langium/elections/election-emil-krebs-committer-eclipse-langium)** in October 2023, contributing since 2022. I built the [showcases](https://langium.org/showcase/) on langium.org and brought its playground to [Langium 4.1](https://github.com/eclipse-langium/langium-website/pull/288).
+**[Elected Eclipse Langium Committer](https://projects.eclipse.org/projects/ecd.langium/elections/election-emil-krebs-committer-eclipse-langium)** in October 2023, contributing since 2022. I built four of the [showcases](https://langium.org/showcase/) on langium.org and brought its playground to [Langium 4.1](https://github.com/eclipse-langium/langium-website/pull/288).
 
 Also merged in [Fresh](https://github.com/freshframework/fresh/pull/3421), [Eclipse Theia](https://github.com/eclipse-theia/theia-website/pull/940), and [Lumino](https://github.com/jupyterlab/lumino/pull/799).
 
