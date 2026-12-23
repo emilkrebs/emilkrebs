@@ -1,68 +1,25 @@
-<a href="https://emilkrebs.dev"><img src="assets/hero-v6.svg" alt="Emil Krebs — Software Engineer at TypeFox GmbH, Kiel. Developer tooling, privacy-first software, and evidence-based health tools." width="100%"></a>
+<a href="https://emilkrebs.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp"><img src="assets/hero-light.webp" alt="Emil Krebs. Software engineer at TypeFox, Kiel. Elected Eclipse Langium Committer." width="100%"></picture></a>
 
-## 01 · Enterprise
+I build the tools that read, understand, and transform code, and ship products of my own.
 
-Domain-specific tooling in the enterprise ecosystem at **[TypeFox GmbH](https://typefox.io/)** (Kiel): VSCode-Extensions, language servers, Langium-based DSLs, and Theia-based IDE platforms, plus open-source contributions to Theia and Langium. Enterprise engagements are under NDA.
+### Open source
 
-## 02 · Live products
+**[Elected Eclipse Langium Committer](https://projects.eclipse.org/projects/ecd.langium/elections/election-emil-krebs-committer-eclipse-langium)** in October 2023, contributing since 2022. I built four of the [showcases](https://langium.org/showcase/) on langium.org and brought its playground to [Langium 4.1](https://github.com/eclipse-langium/langium-website/pull/288).
 
-<table>
-<tr>
-<td width="120" align="center" valign="middle"><a href="https://vailnote.com"><img src="https://raw.githubusercontent.com/emilkrebs/VailNote/main/static/android-chrome-192x192.png" alt="VailNote" width="56" height="56"></a></td>
-<td valign="middle">
-<strong><a href="https://vailnote.com">VailNote</a></strong><br>
-Privacy-first note &amp; secret sharing, zero-knowledge by design.<br>
-<a href="https://vailnote.com">site ↗</a> · <a href="https://github.com/emilkrebs/VailNote">source ↗</a>
-</td>
-</tr>
-<tr>
-<td width="120" align="center" valign="middle"><a href="https://github.com/emilkrebs/med-research-mcp"><img src="https://raw.githubusercontent.com/emilkrebs/med-research-mcp/main/mcpb/icon.png" alt="med-research-mcp" width="56" height="56"></a></td>
-<td valign="middle">
-<strong><a href="https://github.com/emilkrebs/med-research-mcp">med-research-mcp</a></strong><br>
-Evidence-graded literature search for AI agents: an MCP server for PubMed, Europe PMC, ChinaXiv and RussiaRxiv that ranks results by study design and flags retractions, preprints and animal-only studies.<br>
-<a href="https://www.npmjs.com/package/med-research-mcp">npm ↗</a> · <a href="https://github.com/emilkrebs/med-research-mcp">source ↗</a>
-</td>
-</tr>
-<tr>
-<td width="120" align="center" valign="middle"><a href="https://emilkrebs.dev"><img src="assets/dev-mark.svg" alt="emilkrebs.dev" width="56" height="56"></a></td>
-<td valign="middle">
-<strong><a href="https://emilkrebs.dev">emilkrebs.dev</a></strong><br>
-Personal site, set like a printed language specification.<br>
-<a href="https://emilkrebs.dev">site ↗</a> · <a href="https://github.com/emilkrebs/emilkrebs.dev">source ↗</a>
-</td>
-</tr>
-</table>
+Also merged in [Fresh](https://github.com/freshframework/fresh/pull/3421), [Eclipse Theia](https://github.com/eclipse-theia/theia-website/pull/940), and [Lumino](https://github.com/jupyterlab/lumino/pull/799).
 
-## 03 · In development
+### Work
 
-<table>
-<tr>
-<td width="120" align="center" valign="middle"><a href="https://emilkrebs.dev/#projects"><img src="assets/prami.svg" alt="Prami" width="56" height="56"></a></td>
-<td valign="middle">
-<strong><a href="https://emilkrebs.dev/#projects">Prami</a></strong><br>
-Active recall &amp; spaced repetition, engineered so the review schedule fades into the background.
-</td>
-</tr>
-<tr>
-<td width="120" align="center" valign="middle"><a href="https://emilkrebs.dev/healthstack"><img src="assets/healthstack.svg" alt="Healthstack" width="56" height="56"></a></td>
-<td valign="middle">
-<strong><a href="https://emilkrebs.dev/healthstack">Healthstack</a></strong><br>
-A specialized IDE for lifestyle optimization on Eclipse Theia: biomarker tracking, unit conversion, purpose-built DSL.
-</td>
-</tr>
-</table>
+Language servers, Langium DSLs, VS Code extensions, and IDEs for clients at [TypeFox](https://www.typefox.io). Alongside, I study Computer Science and Sociology at Kiel University.
 
-## 04 · Archive
+### Projects
 
-[Generator-Discord](https://github.com/emilkrebs/Generator-Discord), Discord bot scaffolder on [npm](https://npmjs.com/package/generator-discord) · Spigot plugins · Discord bots (2022–2024, archived).
+- **[Prami](https://prami.app)**: active recall and spaced repetition, in preview
+- **[Healthstack](https://emilkrebs.dev/healthstack/)**: an IDE for lifestyle optimization with its own language, in preview
+- **[VailNote](https://vailnote.com)**: encrypted notes that destroy themselves
+- **[Med Research MCP](https://emilkrebs.dev/med-research-mcp/)**: evidence-graded literature search for AI agents
+- **[WatchLock](https://github.com/emilkrebs/WatchLock)**: lock your phone with your smartwatch
 
-[WatchLock](https://github.com/emilkrebs/WatchLock) — lock your phone from your watch (Android + Wear OS). Play Store listing no longer live; source stays up.
+### Contact
 
-## 05 · Index
-
-<p>
-<a href="https://emilkrebs.dev"><img src="assets/dev-mark.svg" alt="" width="20" height="20" align="absmiddle"> emilkrebs.dev</a>&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/emilkrebs"><img src="assets/icon-github.svg" alt="" width="20" height="20" align="absmiddle"> GitHub</a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/emilkrebs/"><img src="assets/icon-linkedin.svg" alt="" width="20" height="20" align="absmiddle"> LinkedIn</a>&nbsp;&nbsp;&nbsp;
-<a href="https://medium.com/@emilkrebs"><img src="assets/icon-medium.svg" alt="" width="20" height="20" align="absmiddle"> Medium</a>
-</p>
+[hello@emilkrebs.dev](mailto:hello@emilkrebs.dev) · [emilkrebs.dev](https://emilkrebs.dev) · [LinkedIn](https://www.linkedin.com/in/emilkrebs/)
